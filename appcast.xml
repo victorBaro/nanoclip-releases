@@ -8,6 +8,22 @@
 
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.12.0</title>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.12.0</h2><ul><li>Transcribe speech from local video files on your Mac. Copy a video in Finder, expand its preview in NanoClip, and choose Transcribe. Requires macOS 26 or later and a supported Mac and language.</li><li>Add Transcribe Video to Pro Flows and chain the transcript with text actions such as Summarize.</li><li>Close the results panel to cancel a running transcription or Flow.</li></ul>
+            ]]></description>
+            <pubDate>Fri, 27 Nov 2026 21:23:30 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanoclip-releases/releases/download/v1.12.0/NanoClip.dmg"
+                sparkle:edSignature="TtQO3rfIsK4Eb6GxuIhEEAGRIluAIaHfjYh3RS7OiWWaQonlyL5e9tbDXjePrAk+O0MwuFm4xhJiIdNbBIhzBA=="
+                length="17179586"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.11.0</title>
             <sparkle:version>71</sparkle:version>
             <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
