@@ -8,6 +8,22 @@
 
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.14.0</title>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.14.0</h2><ul><li>Copy several files or folders in Finder and paste the whole selection from one history entry. Find it by any filename.</li><li>Automatic paste now follows the active keyboard layout, including Dvorak.</li><li>Compress videos to an MP4 of 20 MB or less with a new Flow.</li><li>Extract a video’s audio as an M4A file, or transcribe speech directly from Quick Flow.</li><li>Shift-drag in Finder now gives feedback when NanoClip is checking a file or no Flows match.</li><li>Clean is now the default picker theme.</li></ul>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 10:46:22 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanoclip-releases/releases/download/v1.14.0/NanoClip.dmg"
+                sparkle:edSignature="Iz1X0FhbzDtAuYCU5AS4MunUYpfLZSX3VVjYURrRWvurMNqVBGcLot9ePXmc0M8t2mYvFzHSoikLjPkShrglBQ=="
+                length="17198399"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.12.0</title>
             <sparkle:version>72</sparkle:version>
             <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
