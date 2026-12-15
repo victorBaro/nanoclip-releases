@@ -8,6 +8,22 @@
 
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.15.0</title>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.15.0</h2><ul><li>NanoClip Pro can now run a saved Flow automatically when files arrive in a Finder folder. Open Settings → Flow Folders to get started.</li><li>Compress images, format JSON, or transcribe videos on supported Macs. Results go to a separate folder and originals stay in place.</li><li>Pause a folder, follow progress, retry failed files, or reveal finished results in Finder.</li><li>Clipboard history now saves changes in order, so recent edits are less likely to disappear after restarting NanoClip.</li></ul>
+            ]]></description>
+            <pubDate>Tue, 15 Dec 2026 03:26:03 +0100</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanoclip-releases/releases/download/v1.15.0/NanoClip.dmg"
+                sparkle:edSignature="dJuA1/jrKiu9pYOD2vLoQQ1dCEn90ZNcc9sRauSJubzdOOnqCze3JNDltzl4ajxy4LAEMfuW0Ve7tXvIHs2fDw=="
+                length="17507834"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.14.0</title>
             <sparkle:version>74</sparkle:version>
             <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
