@@ -8,6 +8,22 @@
 
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.15.1</title>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>1.15.1</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>What's New in 1.15.1</h2><ul><li>Pause clipboard capture from the menu bar for 5 minutes, 15 minutes, an hour, or until you resume.</li><li>Keep clips in their original order with a new “Move to Top after Pasting” setting.</li><li>Right-click clips, snippets and collections to access common actions.</li><li>Expanded keyboard shortcut reference, including custom shortcuts.</li><li>Improved Clear History confirmation, including clearer information about synced clips.</li></ul>
+            ]]></description>
+            <pubDate>Sun, 27 Dec 2026 11:54:27 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanoclip-releases/releases/download/v1.15.1/NanoClip.dmg"
+                sparkle:edSignature="aduLmUkEAO9vmdy0eTY+U8kbWy+UaUdN59XSnHaHG2pk6Wty8uynSEierduHlsAM1Kv3ywuQzSirf2h68W1DAA=="
+                length="17578499"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.15.0</title>
             <sparkle:version>75</sparkle:version>
             <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
