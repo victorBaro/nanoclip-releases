@@ -8,6 +8,22 @@
 
         <!-- Add new versions above this line -->
         <item>
+            <title>Version 1.16.0</title>
+            <sparkle:version>77</sparkle:version>
+            <sparkle:shortVersionString>1.16.0</sparkle:shortVersionString>
+            <description><![CDATA[
+                <h2>Introducing Smart Paste</h2><ul><li>Select a clip and press Option + Return to extract useful details, take an action or run a Flow.</li><li>Quickly pick out a phone number, address or date, edit it before pasting, open Maps or prepare a Calendar event.</li><li>Navigate between Details, Actions and Flows using the arrow keys. Pro users can run a saved Flow on an entire clip or a specific detail.</li></ul><h2>Also improved:</h2><ul><li>Press Space to open or close previews of clipboard items and snippets.</li></ul>
+            ]]></description>
+            <pubDate>Tue, 29 Dec 2026 06:39:52 -0800</pubDate>
+            <enclosure
+                url="https://github.com/victorBaro/nanoclip-releases/releases/download/v1.16.0/NanoClip.dmg"
+                sparkle:edSignature="YOsUJO7HyOpwifzsU6v6dtvN7au0kLUQDOvteaQUkyCY9wCXUzS5b5uVt4MC5b64A7D0/uqg6WZEQBSVBhvRCA=="
+                length="17976651"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.15.1</title>
             <sparkle:version>76</sparkle:version>
             <sparkle:shortVersionString>1.15.1</sparkle:shortVersionString>
